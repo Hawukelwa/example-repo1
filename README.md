@@ -10,11 +10,11 @@ It classifies customer feedback as positive, negative, or neutral based on the r
 
 \## Files included
 
-\- `sentiment\_analysis.py` — main script to run the model (or `notebook.ipynb` if you used a Jupyter notebook)
+\- `sentiment\_analysis.py`  main script to run the model (or `notebook.ipynb` if you used a Jupyter notebook)
 
-\- `requirements.txt` — list of Python packages used (if available)
+\- `requirements.txt`  list of Python packages used (if available)
 
-\- `data/` — (not included in repo if large; indicate how to obtain the dataset)
+\- `data/`  (not included in repo if large; indicate how to obtain the dataset)
 
 
 
@@ -26,7 +26,7 @@ It classifies customer feedback as positive, negative, or neutral based on the r
 
 \- scikit-learn
 
-\- NLTK (or spaCy) — whichever you used
+\- NLTK (or spaCy) whichever you used
 
 
 
